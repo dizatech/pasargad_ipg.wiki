@@ -52,12 +52,12 @@ else{
 }
 ```
 ## Payment check and verification
-After payment the customer will be redirected back to the callback URL provided in payment request phase via a GET request carrying all necessary data. Data fields sent by IPG are:
+After payment the customer will be redirected back to the redirect address provided in payment request phase via a GET request carrying all necessary data. Data fields sent by IPG are:
 * tref: Payment reference id which may be saved for further use and displayed to customer
 * iN: Unique invoice number used in payment request phase to acquire payment token
 * iD: invoice date
 
-Using the mentioned parameter we should check payment status via `checkTransaction` method.
+Using the mentioned parameters we should check payment status via `checkTransaction` method.
 ### `checkTransaction` method
 #### Arguments:
 * invoice_number: unique invoice number
@@ -107,8 +107,8 @@ $result = $ipg->verifyTransaction( $amount, $invoice_number, $invoice_date );
 In case we need to cancel customer order immediately after payment (maximum 2 hours later) we can simply reverse the payment transaction which may result to full and instant refund to customers bank account. For reversing transactions we can call `refundPayment` method.
 ### `refundPayment` method
 #### Arguments:
-* invoice_number:
-* invoice_date
+* invoice_number: unique invoice number
+* invoice_date: invoice date in `Y/m/D H:i:s` format
 #### Returns:
 An object with the following properties:
 * status: `success` or `error`
