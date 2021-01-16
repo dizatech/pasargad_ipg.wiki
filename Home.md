@@ -1,4 +1,4 @@
-## Payment Cycle??
+## Payment Cycle
 For a payment transaction we have to request a payment via web service. If our request is successful the IPG will return a token which we should use while redirecting customer to payment page. Customer will be redirected back to our desired URL(redirect address) from payment page via a GET request carrying data which may be used to check and verify customer's transaction using web service.
 ## Request payment
 For a payment transaction we should send a payment a request to IPG and acquire a token. This may be accomplished by calling `getToken` method.
