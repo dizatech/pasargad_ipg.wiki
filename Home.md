@@ -20,7 +20,7 @@ $ipg = new Dizatech\PasargadIpg\PasargadIpg($args);
 #### Arguments:
 * amount: payment amount in Rials
 * invoice_number: unique invoice number(can contain letters)
-* invoice_date: invoice date in `Y/m/D H:i:s` format
+* invoice_date: invoice date in `Y/m/d H:i:s` format
 * redirect_address: URL to which customer may be redirected after payment
 #### Returns:
 An object with the following properties:
@@ -61,7 +61,7 @@ Using the mentioned parameters we should check payment status via `checkTransact
 ### `checkTransaction` method
 #### Arguments:
 * invoice_number: unique invoice number
-* invoice_date: invoice date in `Y/m/D H:i:s` format
+* invoice_date: invoice date in `Y/m/d H:i:s` format
 #### Returns:
 An object with the following properties:
 * status: `success` or `error`
@@ -108,7 +108,7 @@ In case we need to cancel customer order immediately after payment (maximum 2 ho
 ### `refundPayment` method
 #### Arguments:
 * invoice_number: unique invoice number
-* invoice_date: invoice date in `Y/m/D H:i:s` format
+* invoice_date: invoice date in `Y/m/d H:i:s` format
 #### Returns:
 An object with the following properties:
 * status: `success` or `error`
