@@ -113,6 +113,7 @@ In case we need to cancel customer order immediately after payment (maximum 2 ho
 An object with the following properties:
 * status: `success` or `error`
 * message: contains error message when `status` is `error`
+* shaparak_ref: Shaparak Reference ID when `status` is `success`
 #### Code sample:
 ```php
 $args = [
